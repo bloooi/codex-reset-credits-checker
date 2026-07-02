@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Reset Credits Checker"
+  short_description: "Check Codex reset credit availability"
+  default_prompt: "Use $codex-reset-credits-checker to summarize my available reset credits without exposing credentials."
